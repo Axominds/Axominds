@@ -24,3 +24,52 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+.fade-up {
+  opacity: 0;
+  transform: translateY(12px);
+  animation: fade-up 0.9s ease forwards;
+}
+
+.fade-up[data-delay="1"] {
+  animation-delay: 0.1s;
+}
+
+.fade-up[data-delay="2"] {
+  animation-delay: 0.2s;
+}
+
+.fade-up[data-delay="3"] {
+  animation-delay: 0.3s;
+}
+
+.soft-float {
+  animation: soft-float 6s ease-in-out infinite;
+}
+
+@keyframes fade-up {
+  0% {
+    opacity: 0;
+    transform: translateY(24px) scale(0.97);
+  }
+  60% {
+    opacity: 1;
+    transform: translateY(-4px) scale(1.02);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes soft-float {
+  0% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+  100% {
+    transform: translateY(0px);
+  }
+}

@@ -32,6 +32,7 @@ header { background: var(--paper); border-bottom: 1px solid var(--line); }
 .navlinks a:hover, .navlinks a[aria-current] { color: var(--purple); background: #eee8fc; }
 .navlinks .nav-contact { color: white; background: #221735; padding-inline: 15px; }
 .navlinks .nav-contact:hover, .navlinks .nav-contact[aria-current] { background: var(--purple); color: white; }
+.nav-toggle { display: none; }
 .home-hero { position: relative; isolation: isolate; overflow: hidden; color: white; background: var(--dark); padding: 0; }
 .home-hero-grid { position: relative; display: grid; grid-template-columns: 55% 45%; min-height: 522px; align-items: center; }
 .home-hero-copy { position: relative; z-index: 1; padding: 68px 0; }
@@ -166,9 +167,14 @@ footer a:hover { text-decoration: underline; text-underline-offset: 3px; }
 }
 @media (max-width: 690px) {
   .wrap { width: calc(100% - 34px); }
-  .nav { flex-direction: column; align-items: flex-start; gap: 9px; padding-block: 13px; }
-  .navlinks { gap: 4px; }
-  .navlinks a { padding: 6px 8px; }
+  .nav { position: relative; min-height: 68px; flex-wrap: wrap; gap: 0 12px; padding-block: 12px; }
+  .nav-toggle { display: inline-flex; width: 44px; height: 44px; flex: 0 0 auto; flex-direction: column; align-items: center; justify-content: center; gap: 5px; margin-left: auto; border: 1px solid var(--line); border-radius: 9px; background: white; color: var(--ink); cursor: pointer; }
+  .nav-toggle > span:not(.sr-only) { display: block; width: 19px; height: 2px; border-radius: 2px; background: currentColor; }
+  .nav-toggle[aria-expanded="true"] { border-color: #c9b7e9; background: #eee8fc; }
+  .navlinks { display: none; width: 100%; flex-direction: column; align-items: stretch; gap: 3px; padding-top: 10px; }
+  .navlinks.is-open { display: flex; }
+  .navlinks a { padding: 10px 12px; }
+  .navlinks .nav-contact { margin-top: 3px; text-align: center; }
   .home-hero-grid { display: block; min-height: 0; }
   .home-hero-copy { padding: 45px 0 34px; }
   .home-art { position: relative; height: 230px; margin: -25px -17px 0; width: calc(100% + 34px); right: auto; }

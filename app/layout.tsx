@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import NavMenu from "./NavMenu";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -12,7 +13,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
     <a className="btn light skip" href="#main">Skip to content</a>
     <header><div className="wrap nav">
       <Link className="brand" href="/"><span className="brand-logo-frame"><img src="/logo.jpeg" alt=""/></span><span>Axominds</span></Link>
-      <nav className="navlinks" aria-label="Main navigation"><Link href="/">Home</Link><Link href="/services">Services &amp; Pricing</Link><Link href="/projects">Projects</Link><Link href="/about">About</Link><a className="nav-contact" href="#contact">Contact Us</a></nav>
+      <NavMenu />
     </div></header>
     <main id="main">{children}</main>
     <footer id="contact"><div className="wrap footer-wrap">

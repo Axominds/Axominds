@@ -16,7 +16,7 @@ export default function Home() {
           <h3>Static Website</h3><p>Responsive essentials for a clear online presence.</p>
           <div className="static-card-bottom"><span><small>Package starts at</small><strong>NPR 20,000</strong></span><span className="btn light">View pricing</span></div>
         </Link>
-        {[["Dynamic Website (CMS)","Manage your pages and content in the CMS admin portal.","https://tachydro.com.np/","View TAC Hydro"],["Custom Web Application","Get software built around your workflows and integrations.","https://myretreatnest.com/","View My Retreat Nest"]].map(([title,copy,href,action])=><article className="card service-summary" key={title}><h3>{title}</h3><p>{copy}</p><a className="text-link" href={href} target="_blank" rel="noreferrer">{action}</a></article>)}
+        {[["Dynamic Website (CMS)","Manage your pages and content in the CMS admin portal.","https://tachydro.com.np/","View TAC Hydro"],["Custom Web Application","Get software built around your workflows and integrations.","https://myretreatnest.com/","View My Retreat Nest"]].map(([title,copy,href,action])=><article className="card service-summary" key={title}><h3>{title}</h3><p>{copy}</p><a className="package-view-link" href={href} target="_blank" rel="noreferrer">{action}</a></article>)}
       </div></section>
       <section><div className="cta"><div><h2>Need a project-specific estimate?</h2><p>Share your requirements so we can prepare a scope, timeline and quote.</p></div><a className="btn light" href="mailto:info@axominds.com?subject=Project%20inquiry">Request a quotation</a></div></section>
     </div>

@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#263c31">
+  <meta name="description" content="Try the sample inquiry form for the Alder &amp; Grain interiors studio.">
+  <title>Contact Us | Alder &amp; Grain</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="contact.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="wordmark" href="index.html">Alder &amp; Grain</a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html" aria-current="page">Contact Us</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <div class="shell page-intro">
+      <h1>Contact Us</h1>
+      <p>Tell us what you’re planning, from a single room to a full interior.</p>
+    </div>    <section class="shell contact-layout" aria-label="Project inquiry">
+      <div>
+        <h2>What to include</h2>
+        <p>Describe your space, your timeline, and the changes you want to make. A rough budget is helpful if you have one.</p>
+        <p class="demo-note" id="demo-note">This is a sample form. Use it to preview an inquiry on this page.</p>
+      </div>
+      <form id="demo-inquiry" aria-describedby="demo-note" hidden>
+        <div class="form-field"><label for="name">Name</label><input id="name" name="name" required maxlength="100" autocomplete="name"></div>
+        <div class="form-field"><label for="email">Email</label><input id="email" name="email" type="email" required maxlength="150" autocomplete="email"></div>
+        <div class="form-field wide-field">
+          <label for="project">Project type</label>
+          <select id="project" name="project" required>
+            <option value="">Choose a project type</option>
+            <option>Whole-room interiors</option><option>Furniture and joinery</option><option>Styling and sourcing</option>
+          </select>
+        </div>
+        <div class="form-field wide-field"><label for="message">Project details</label><textarea id="message" name="message" required maxlength="1200"></textarea></div>
+        <button class="button primary" type="submit">Preview inquiry</button>
+        <p id="form-status" role="status"></p>
+        <div class="inquiry-preview wide-field" id="inquiry-preview" hidden><h3>Inquiry preview</h3><p id="inquiry-summary"></p></div>
+      </form>
+      <noscript><p>Enable JavaScript to preview a sample inquiry.</p></noscript>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <div><a class="wordmark" href="index.html">Alder &amp; Grain</a><p>Sample interiors studio by Axominds</p></div>
+      <a class="footer-link" href="/services#static">Static Website package details</a>
+    </div>
+  </footer>
+</body>
+</html>
